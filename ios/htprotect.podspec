@@ -12,12 +12,11 @@ A new Flutter plugin project.
   s.homepage         = 'http://example.com'
   s.author           = { '' => '' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/HtprotectPlugin.{h,m}'
-  s.public_header_files = 'Classes/HtprotectPlugin.h'
+  s.source_files = 'htprotect/Sources/htprotect/**/*.{h,m}'
+  s.public_header_files = 'htprotect/Sources/htprotect/include/*.h'
   s.dependency 'Flutter'
-  s.vendored_frameworks = "Classes/RiskPerception.framework"
-  s.resource = "Assets/RiskPerceptionBundle.bundle"
-  s.platform = :ios, '9.0'
+  s.vendored_frameworks = "htprotect/Frameworks/RiskPerception.xcframework"
+  s.platform = :ios, '12.0'
   s.frameworks = "AdSupport", "AVFoundation", "CoreTelephony", "SystemConfiguration"
   s.libraries = "c++.1"
 
